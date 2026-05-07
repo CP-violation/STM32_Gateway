@@ -1,0 +1,17 @@
+.\lora.o: ..\LORA\lora.c
+.\lora.o: ..\LORA\lora.h
+.\lora.o: ..\CMSIS\stm32f10x.h
+.\lora.o: ..\CMSIS\core_cm3.h
+.\lora.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\lora.o: ..\CMSIS\system_stm32f10x.h
+.\lora.o: ..\USER\stm32f10x_conf.h
+.\lora.o: ..\FWlib\inc\stm32f10x_gpio.h
+.\lora.o: ..\CMSIS\stm32f10x.h
+.\lora.o: ..\FWlib\inc\stm32f10x_rcc.h
+.\lora.o: ..\FWlib\inc\stm32f10x_usart.h
+.\lora.o: ..\FWlib\inc\misc.h
+.\lora.o: ..\Delay\delay.h
+.\lora.o: ..\USER\usart3.h
+.\lora.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+.\lora.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\lora.o: ..\USER\usart1.h

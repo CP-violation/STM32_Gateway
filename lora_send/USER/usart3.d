@@ -1,0 +1,16 @@
+.\usart3.o: usart3.c
+.\usart3.o: ..\Delay\delay.h
+.\usart3.o: ..\CMSIS\stm32f10x.h
+.\usart3.o: ..\CMSIS\core_cm3.h
+.\usart3.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\usart3.o: ..\CMSIS\system_stm32f10x.h
+.\usart3.o: ..\USER\stm32f10x_conf.h
+.\usart3.o: ..\FWlib\inc\stm32f10x_gpio.h
+.\usart3.o: ..\CMSIS\stm32f10x.h
+.\usart3.o: ..\FWlib\inc\stm32f10x_rcc.h
+.\usart3.o: ..\FWlib\inc\stm32f10x_usart.h
+.\usart3.o: ..\FWlib\inc\misc.h
+.\usart3.o: usart3.h
+.\usart3.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\usart3.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\usart3.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h

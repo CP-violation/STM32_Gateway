@@ -1,0 +1,12 @@
+.\delay.o: ..\Delay\delay.c
+.\delay.o: ..\Delay\delay.h
+.\delay.o: ..\CMSIS\stm32f10x.h
+.\delay.o: ..\CMSIS\core_cm3.h
+.\delay.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\delay.o: ..\CMSIS\system_stm32f10x.h
+.\delay.o: ..\USER\stm32f10x_conf.h
+.\delay.o: ..\FWlib\inc\stm32f10x_gpio.h
+.\delay.o: ..\CMSIS\stm32f10x.h
+.\delay.o: ..\FWlib\inc\stm32f10x_rcc.h
+.\delay.o: ..\FWlib\inc\stm32f10x_usart.h
+.\delay.o: ..\FWlib\inc\misc.h

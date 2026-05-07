@@ -1,0 +1,14 @@
+#下面这些内容是为了让MyBatis映射
+#指定Mybatis的Mapper文件
+  mybatis.mapper-locations: classpath:mappers/*xml
+#指定Mybatis的实体目录
+  mybatis.type-aliases-package: com.example.springboot.mybatis.entity
+# 应用服务 WEB 访问端口
+  server.port: 9090
+  spring:
+    datasource:
+      driver-class-name: com.mysql.jdbc.Driver
+      url: jdbc:mysql://${ip}:3306/4g?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8
+      username: ding
+      password: 12345678
+  ip: 116.204.77.235
